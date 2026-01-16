@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tatiana | Implementación de facturación y gestión</title>
+  <meta name="description" content="Implementación y puesta en marcha de facturación y gestión para negocios en Argentina. Pagás por Mercado Pago y coordino la activación." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio">
+        <span class="brand__chip">
+          <img src="./logo.jpg" alt="Logo" />
+        </span>
+        <span class="brand__name">Tatiana</span>
+      </a>
+
+      <nav class="nav nav--desktop" aria-label="Navegación principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#proceso">Cómo trabajo</a>
+        <a href="#planes">Planes</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="topbar__actions">
+        <a class="btn btn--ghost hide-mobile" href="#planes">Ver planes</a>
+        <a class="btn btn--primary hide-mobile"
+           href="https://wa.me/5493549528413?text=Hola%20Tatiana,%20quiero%20info%20sobre%20los%20planes"
+           target="_blank" rel="noopener">WhatsApp</a>
+
+        <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú móvil -->
+    <div class="mobileMenu" id="mobileMenu" hidden>
+      <div class="container mobileMenu__inner">
+        <a href="#servicios" class="mobileMenu__link">Servicios</a>
+        <a href="#proceso" class="mobileMenu__link">Cómo trabajo</a>
+        <a href="#planes" class="mobileMenu__link">Planes</a>
+        <a href="#sobre-mi" class="mobileMenu__link">Sobre mí</a>
+        <a href="#faq" class="mobileMenu__link">FAQ</a>
+        <a href="#contacto" class="mobileMenu__link">Contacto</a>
+
+        <div class="mobileMenu__cta">
+          <a class="btn btn--primary btn--full" href="#planes">Ver planes</a>
+          <a class="btn btn--ghost btn--full"
+             href="https://wa.me/5493549528413?text=Hola%20Tatiana,%20quiero%20info%20sobre%20los%20planes"
+             target="_blank" rel="noopener">Hablar por WhatsApp</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="overlay" id="overlay" hidden></div>
+  </header>
+
+  <main id="inicio">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <div class="pill">Argentina · Activación guiada</div>
+
+          <h1 class="hero__title">
+            Implemento y dejo funcionando tu facturación y gestión, sin vueltas.
+          </h1>
+
+          <p class="hero__lead">
+            Soy <strong>Tatiana, analista de sistemas</strong>. Te ayudo a configurar el sistema, cargar lo básico
+            (productos, clientes) y dejar un flujo listo para que arranques a facturar y controlar tu negocio.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#planes">Pagar y activar</a>
+            <a class="btn btn--ghost" href="#servicios">Ver qué incluye</a>
+          </div>
+
+          <ul class="hero__bullets">
+            <li>Pagás por Mercado Pago</li>
+            <li>Me enviás el comprobante</li>
+            <li>Coordinamos activación y arranque</li>
+          </ul>
+
+          <div class="miniTrust">
+            <span>Soporte por WhatsApp</span>
+            <span>Proceso claro</span>
+            <span>Implementación guiada</span>
+          </div>
+        </div>
+
+        <aside class="hero__card reveal">
+          <div class="cardTop">
+            <div class="badge">Rápido</div>
+            <h3>Checklist de activación</h3>
+            <p class="muted">Lo que hacemos después del pago.</p>
+          </div>
+
+          <div class="cardBody">
+            <div class="kpi"><span>1) Confirmación</span><strong>Pago MP</strong></div>
+            <div class="kpi"><span>2) Setup</span><strong>Configuración</strong></div>
+            <div class="kpi"><span>3) Arranque</span><strong>Guía + soporte</strong></div>
+
+            <a class="btn btn--primary btn--full"
+               href="https://wa.me/5493549528413?text=Hola%20Tatiana,%20ya%20pagu%C3%A9%20y%20quiero%20coordinar%20activaci%C3%B3n"
+               target="_blank" rel="noopener">Coordinar activación</a>
+            <a class="link"
+               href="mailto:tatuusosaa06@gmail.com">o escribir por email</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="section">
+      <div class="container">
+        <div class="sectionHead reveal">
+          <h2>Qué hago</h2>
+          <p class="muted">Ofrezco implementación y puesta en marcha. Vos te enfocás en vender, yo ordeno el sistema.</p>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="card reveal">
+            <h3>Implementación</h3>
+            <p>Configuración inicial y estructura para operar. Implica dejar el flujo armado para trabajar sin fricción.</p>
+          </article>
+
+          <article class="card reveal">
+            <h3>Carga inicial</h3>
+            <p>Te ayudo a organizar productos/servicios y clientes. Si ya tenés datos, los adaptamos.</p>
+          </article>
+
+          <article class="card reveal">
+            <h3>Soporte</h3>
+            <p>Te acompaño en el uso real. La idea es que no “lo tengas”, sino que lo uses bien.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proceso -->
+    <section id="proceso" class="section section--alt">
+      <div class="container">
+        <div class="sectionHead reveal">
+          <h2>Cómo trabajo</h2>
+          <p class="muted">Proceso simple, como en las páginas pro: claro, corto y entendible.</p>
+        </div>
+
+        <div class="steps">
+          <div class="step reveal">
+            <div class="step__n">1</div>
+            <div>
+              <div class="step__t">Elegís un plan</div>
+              <div class="muted">Básico o Pro según tu volumen.</div>
+            </div>
+          </div>
+          <div class="step reveal">
+            <div class="step__n">2</div>
+            <div>
+              <div class="step__t">Pagás por Mercado Pago</div>
+              <div class="muted">Abrís el link y completás el pago.</div>
+            </div>
+          </div>
+          <div class="step reveal">
+            <div class="step__n">3</div>
+            <div>
+              <div class="step__t">Me enviás el comprobante</div>
+              <div class="muted">Así aceleramos la activación.</div>
+            </div>
+          </div>
+          <div class="step reveal">
+            <div class="step__n">4</div>
+            <div>
+              <div class="step__t">Activación y guía</div>
+              <div class="muted">Lo dejamos listo y te explico el uso.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Planes -->
+    <section id="planes" class="section">
+      <div class="container">
+        <div class="sectionHead reveal">
+          <h2>Planes</h2>
+          <p class="muted">Pagás online y coordinamos activación. Links directos a tu Mercado Pago.</p>
+        </div>
+
+        <div class="pricing">
+          <article class="plan reveal">
+            <div class="plan__top plan__top--magenta">
+              <h3>Plan Básico</h3>
+              <p>Para empezar con lo esencial.</p>
+            </div>
+            <div class="plan__body">
+              <div class="price">$280.000 <span>/ mes</span></div>
+              <ul class="ticks">
+                <li>Implementación inicial</li>
+                <li>Configuración base</li>
+                <li>Soporte estándar</li>
+              </ul>
+              <a class="btn btn--primary btn--full" href="https://mpago.la/1BsCMpn" target="_blank" rel="noopener">
+                Pagar Básico
+              </a>
+              <a class="link" href="https://wa.me/5493549528413?text=Hola%20Tatiana,%20pagu%C3%A9%20el%20Plan%20B%C3%A1sico%20y%20quiero%20coordinar%20activaci%C3%B3n" target="_blank" rel="noopener">
+                Ya pagué → coordinar
+              </a>
+            </div>
+          </article>
+
+          <article class="plan plan--featured reveal">
+            <div class="ribbon">Más elegido</div>
+            <div class="plan__top plan__top--dark">
+              <h3>Plan Pro</h3>
+              <p>Para negocios con más movimiento.</p>
+            </div>
+            <div class="plan__body">
+              <div class="price">$320.000 <span>/ mes</span></div>
+              <ul class="ticks">
+                <li>Implementación + ajustes</li>
+                <li>Soporte prioritario</li>
+                <li>Guía de uso y seguimiento</li>
+              </ul>
+              <a class="btn btn--primary btn--full" href="https://mpago.la/1PceV1a" target="_blank" rel="noopener">
+                Pagar Pro
+              </a>
+              <a class="link" href="https://wa.me/5493549528413?text=Hola%20Tatiana,%20pagu%C3%A9%20el%20Plan%20Pro%20y%20quiero%20coordinar%20activaci%C3%B3n" target="_blank" rel="noopener">
+                Ya pagué → coordinar
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="ctaBanner reveal">
+          <div>
+            <h3>¿Necesitás algo a medida?</h3>
+            <p>Integraciones y funcionalidades para tu negocio. Lo vemos y te paso una propuesta.</p>
+          </div>
+          <a class="btn btn--ghost"
+             href="https://wa.me/5493549528413?text=Hola%20Tatiana,%20necesito%20algo%20a%20medida.%20%C2%BFLo%20vemos%3F"
+             target="_blank" rel="noopener">Agendar por WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre mí -->
+    <section id="sobre-mi" class="section section--alt">
+      <div class="container">
+        <div class="about reveal">
+          <div>
+            <h2>Hola, soy Tatiana</h2>
+            <p class="muted">
+              Soy analista de sistemas y me dedico a implementar soluciones de facturación y gestión para negocios.
+              Mi enfoque es práctico: definir lo mínimo necesario, configurarlo bien y dejarte un proceso que puedas sostener.
+            </p>
+            <div class="about__actions">
+              <a class="btn btn--primary"
+                 href="https://wa.me/5493549528413?text=Hola%20Tatiana,%20quiero%20que%20me%20recomiendes%20un%20plan"
+                 target="_blank" rel="noopener">Hablemos</a>
+              <a class="btn btn--ghost" href="mailto:tatuusosaa06@gmail.com">Enviar email</a>
+            </div>
+          </div>
+
+          <div class="card aboutCard reveal">
+            <h3>Qué te llevás</h3>
+            <ul class="ticks">
+              <li>Arranque guiado</li>
+              <li>Configuración clara</li>
+              <li>Soporte por WhatsApp</li>
+              <li>Orden para operar</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="sectionHead reveal">
+          <h2>Preguntas frecuentes</h2>
+          <p class="muted">Como en las capturas: cards simples, sin enredo.</p>
+        </div>
+
+        <div class="faq">
+          <details class="faq__item reveal">
+            <summary>¿Qué pasa después de pagar?</summary>
+            <div class="faq__content">Me enviás el comprobante por WhatsApp y coordinamos activación y configuración inicial.</div>
+          </details>
+
+          <details class="faq__item reveal">
+            <summary>¿Cuánto tarda la activación?</summary>
+            <div class="faq__content">Se coordina en horario hábil. Depende de la configuración que requieras, pero el proceso es directo.</div>
+          </details>
+
+          <details class="faq__item reveal">
+            <summary>¿Incluye soporte?</summary>
+            <div class="faq__content">Sí. En Pro es prioritario y con seguimiento para que arranques sin trabarte.</div>
+          </details>
+
+          <details class="faq__item reveal">
+            <summary>¿Me ayudás con la carga inicial?</summary>
+            <div class="faq__content">Sí, te guío y dejamos una base armada (productos/servicios y clientes).</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="section section--alt">
+      <div class="container">
+        <div class="contact reveal">
+          <div>
+            <h2>Contacto</h2>
+            <p class="muted">Si querés que te recomiende un plan, decime cuántas ventas tenés por mes y qué necesitás.</p>
+          </div>
+
+          <div class="contact__cards">
+            <a class="contactCard"
+               href="https://wa.me/5493549528413?text=Hola%20Tatiana,%20quiero%20info%20sobre%20los%20planes"
+               target="_blank" rel="noopener">
+              <div class="contactCard__t">WhatsApp</div>
+              <div class="contactCard__v">+54 9 3549 528413</div>
+              <div class="contactCard__m">Respuesta rápida</div>
+            </a>
+
+            <a class="contactCard" href="mailto:tatuusosaa06@gmail.com">
+              <div class="contactCard__t">Email</div>
+              <div class="contactCard__v">tatuusosaa06@gmail.com</div>
+              <div class="contactCard__m">Consultas detalladas</div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="muted">© <span id="year"></span> Tatiana.</div>
+        <a class="link" href="#inicio">Volver arriba</a>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+
+    const burger = document.getElementById("burger");
+    const mobileMenu = document.getElementById("mobileMenu");
+    const overlay = document.getElementById("overlay");
+
+    function openMenu(){
+      mobileMenu.hidden = false;
+      overlay.hidden = false;
+      requestAnimationFrame(() => {
+        mobileMenu.classList.add("is-open");
+        overlay.classList.add("is-open");
+      });
+      burger.setAttribute("aria-expanded","true");
+      document.body.classList.add("no-scroll");
+    }
+    function closeMenu(){
+      mobileMenu.classList.remove("is-open");
+      overlay.classList.remove("is-open");
+      burger.setAttribute("aria-expanded","false");
+      document.body.classList.remove("no-scroll");
+      setTimeout(() => {
+        mobileMenu.hidden = true;
+        overlay.hidden = true;
+      }, 160);
+    }
+
+    burger.addEventListener("click", () => {
+      const isOpen = burger.getAttribute("aria-expanded")==="true";
+      isOpen ? closeMenu() : openMenu();
+    });
+    overlay.addEventListener("click", closeMenu);
+    mobileMenu.addEventListener("click", (e) => {
+      if (e.target.classList.contains("mobileMenu__link")) closeMenu();
+    });
+
+    // animaciones al scrollear
+    const els = document.querySelectorAll(".reveal");
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(en => {
+        if(en.isIntersecting){
+          en.target.classList.add("is-visible");
+          io.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    els.forEach(el => io.observe(el));
+  </script>
+</body>
+</html>
